@@ -1,32 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://daeheung-karaoke-note.notewell.site/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title><![CDATA[마사지]]></title>
-  <link>https://daeheung-karaoke-note.notewell.site/</link>
-  <description><![CDATA[마사지 - 방화 마사지 이벤트 관련 최신 소식 및 가이드]]></description>
-  <language>ko</language>
-  <pubDate>Wed, 10 Jun 2026 20:52:51 GMT</pubDate>
-  <lastBuildDate>Wed, 10 Jun 2026 20:52:51 GMT</lastBuildDate>
+  <title><![CDATA[대흥 대흥 노래방 가격 정보]]></title>
+  <link>https://daeheung-karaoke-note.notewell.site</link>
+  <description><![CDATA[대흥 노래방 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+  <language>ko-KR</language>
+  <pubDate>Thu, 30 Jul 2026 12:37:25 GMT</pubDate>
+  <lastBuildDate>Thu, 30 Jul 2026 12:37:25 GMT</lastBuildDate>
   <atom:link href="https://daeheung-karaoke-note.notewell.site/feed.xml" rel="self" type="application/rss+xml" />
   
     <item>
-      <title><![CDATA[방화 마사지 이벤트]]></title>
-      <link>https://daeheung-karaoke-note.notewell.site/posts/checklist-001-d0q1t6.html</link>
-      <guid isPermaLink="true">https://daeheung-karaoke-note.notewell.site/posts/checklist-001-d0q1t6.html</guid>
-      <description><![CDATA[일상의 피로를 해소하고 몸과 마음의 안정을 찾기 위해 많은 분이 전문적인 관리를 찾고 계십니다. 이번에 방화 지역에서 진행되는 특별한 마사지 이벤트는 평소 쌓인 근육의 긴장을 풀고 활력을 되찾는 데 도움을 드리고자 기획되었습니다. 바쁜 현대인들에게 짧은 휴식은 건강을 유지하는 필수 요소이며, 체계적인 관리를 통해 삶의 질을 높이는 시간이 될 것입니다.]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    
-    
-    
-    
-    
-    <item>
-      <title><![CDATA[03년 &#39;파리 덩크&#39;, 21년 &#39;레트로&#39;, 내 속으로 파고든 디테일의 차이점]]></title>
-      <link>https://daeheung-karaoke-note.notewell.site/posts/review-001.html</link>
-      <guid isPermaLink="true">https://daeheung-karaoke-note.notewell.site/posts/review-001.html</guid>
-      <description><![CDATA[nike sb dunk low paris 2003, nike sb dunk low paris 2021 retro, sneaker details, stitching density, paper quality, collectible sneakers, rare footwear]]></description>
-      <pubDate>Fri, 05 Jun 2026 00:00:00 GMT</pubDate>
+      <title><![CDATA[대흥 대흥 노래방 가격 정보 - 공식 홈페이지 오픈 안내]]></title>
+      <link>https://daeheung-karaoke-note.notewell.site/</link>
+      <guid isPermaLink="true">https://daeheung-karaoke-note.notewell.site/</guid>
+      <description><![CDATA[대흥 노래방 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+      <pubDate>Thu, 30 Jul 2026 12:37:25 GMT</pubDate>
     </item>
 </channel>
 </rss>
